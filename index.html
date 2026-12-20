@@ -444,6 +444,7 @@
   }
   .review-dots button[aria-current="true"]{ background: var(--gold); }
   .reviews-more{ display:inline-block; margin-top: 26px; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-light); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 2px; }
+  .reviews-links{ display:flex; gap: 28px; justify-content:center; flex-wrap: wrap; }
   .reviews-more:hover{ color: var(--cream); border-color: var(--cream); }
 
   /* ---------- Listen ---------- */
@@ -717,6 +718,11 @@
 <blockquote>“Pierce was so great to play the accordion during my wife and I’s wedding reception. It was perfect for our venue and we had guests tell us afterward how awesome it was to have live music… Definitely lifts the ambience and experience of a memorable moment.”</blockquote>
 <figcaption>Ethan · Wedding reception · <span>Google</span></figcaption>
 </figure>
+<figure class="review" data-event="festival">
+<div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+<blockquote>“Pierce was great! He showed up early and the accordion was a great addition to our Oktoberfest event. Would recommend!”</blockquote>
+<figcaption>Gillian I. · Oktoberfest event · <span>GigSalad</span></figcaption>
+</figure>
 <figure class="review" data-event="community">
 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
 <blockquote>“Pierce was way to with and willing to go to each of our different dining rooms at our Senior Living Community! He brought nice talent and a fun Oktoberfest to our residents! They loved it!”</blockquote>
@@ -733,7 +739,7 @@
 <div class="review-dots"></div>
 <button class="arrow" type="button" data-dir="1" aria-label="Next review">→</button>
 </div>
-<a class="reviews-more" href="https://maps.google.com/?cid=14701597613069349384" rel="noopener" target="_blank">Read all reviews on Google →</a>
+<div class="reviews-links"><a class="reviews-more" href="https://maps.google.com/?cid=14701597613069349384" rel="noopener" target="_blank">Reviews on Google →</a><a class="reviews-more" href="https://www.gigsalad.com/accordion_ambience_provo#reviews" rel="noopener" target="_blank">Reviews on GigSalad →</a></div>
 </div>
 </div>
 </section>
