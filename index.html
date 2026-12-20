@@ -7,7 +7,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Accordion Ambience | Live Accordion Music for Utah Weddings &amp; Events</title>
 <meta content="Accordion Ambience provides elegant live accordion music for weddings, galas, private events, and special occasions across the Wasatch Front in Utah. Featuring French, European, jazz, tango, and romantic music tailored to your event." name="description"/>
-<meta content="#241014" name="theme-color"/>
+<meta content="#0f1a2b" name="theme-color"/>
 <meta content="Accordion Ambience | Live Accordion Music for Utah Weddings &amp; Events" property="og:title"/>
 <meta content="Accordion Ambience provides elegant live accordion music for weddings, galas, private events, and special occasions across the Wasatch Front in Utah. Featuring French, European, jazz, tango, and romantic music tailored to your event." property="og:description"/>
 <meta content="website" property="og:type"/>
@@ -16,16 +16,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg: #241014;
-    --bg-alt: #2f171c;
-    --bg-panel: #33191f;
-    --gold: #c9a227;
-    --gold-light: #e4c567;
-    --cream: #f4ead8;
-    --cream-dim: #cbb99f;
-    --emerald: #2f4a3c;
-    --emerald-light: #46695590;
-    --line: rgba(244,234,216,0.14);
+    --bg: #0f1a2b;
+    --bg-alt: #15233a;
+    --bg-panel: #1a2b45;
+    --gold: #c9a96e;
+    --gold-light: #e3cb9c;
+    --cream: #f3eee4;
+    --cream-dim: #cdd3dd;
+    --emerald: #2b405f;
+    --emerald-light: #5a76a090;
+    --line: rgba(243,238,228,0.14);
     --radius: 2px;
   }
 
@@ -80,7 +80,7 @@
   }
   .bellows .frame{ stroke: var(--gold-light); }
   .bellows .fold{ stroke: var(--gold); }
-  .bellows .rib{ stroke: #8a6c1f; }
+  .bellows .rib{ stroke: #8c7648; }
   .bellows.dim{ opacity: 0.55; }
   .bellows .end-boxes rect{ fill: none; stroke: var(--gold-light); stroke-width: 1.4; opacity: .9; }
   .bellows .end-boxes rect:nth-child(odd){ opacity: .72; }
@@ -92,7 +92,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(36,16,20,0.86);
+    background: rgba(15,26,43,0.86);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--line);
   }
@@ -153,8 +153,8 @@
     content:"";
     position:absolute; inset:0;
     background:
-      linear-gradient(180deg, var(--bg) 0%, rgba(36,16,20,0) 22%, rgba(36,16,20,0) 68%, var(--bg) 100%),
-      linear-gradient(90deg, rgba(36,16,20,0.35), transparent 30%, transparent 70%, rgba(36,16,20,0.35));
+      linear-gradient(180deg, var(--bg) 0%, rgba(15,26,43,0) 22%, rgba(15,26,43,0) 68%, var(--bg) 100%),
+      linear-gradient(90deg, rgba(15,26,43,0.35), transparent 30%, transparent 70%, rgba(15,26,43,0.35));
     pointer-events:none;
   }
 
@@ -169,7 +169,7 @@
     content:"";
     position:absolute; inset:0;
     background:
-      radial-gradient(circle at 50% 0%, rgba(201,162,39,0.14), transparent 55%);
+      radial-gradient(circle at 50% 0%, rgba(201,169,110,0.14), transparent 55%);
     pointer-events:none;
   }
   .hero h1{
@@ -263,7 +263,7 @@
     position: relative;
     aspect-ratio: 4 / 5;
     overflow: hidden;
-    background: #180d10;
+    background: #0a1220;
   }
   .about-slide{
     position: absolute;
@@ -295,7 +295,7 @@
     bottom: 0;
     padding: 34px 20px 18px;
     color: var(--cream);
-    background: linear-gradient(transparent, rgba(20,9,12,.9));
+    background: linear-gradient(transparent, rgba(9,15,26,.9));
     font-family: 'Fraunces', serif;
     font-size: .96rem;
     line-height: 1.45;
@@ -306,9 +306,9 @@
     z-index: 3;
     width: 42px;
     height: 42px;
-    border: 1px solid rgba(246,232,205,.45);
+    border: 1px solid rgba(240,232,214,.45);
     border-radius: 50%;
-    background: rgba(36,16,20,.72);
+    background: rgba(15,26,43,.72);
     color: var(--cream);
     cursor: pointer;
     font-size: 1.2rem;
@@ -395,7 +395,7 @@
   }
   .chip{
     border: 1px solid var(--emerald-light);
-    background: rgba(47,74,60,0.35);
+    background: rgba(43,64,95,0.35);
     color: var(--cream);
     padding: 10px 20px;
     font-size: 0.86rem;
@@ -475,7 +475,7 @@
   }
   select{ appearance: none; -webkit-appearance:none; }
   select option{ background: var(--bg-panel); color: var(--cream); }
-  input::placeholder, textarea::placeholder{ color: rgba(244,234,216,0.35); }
+  input::placeholder, textarea::placeholder{ color: rgba(243,238,228,0.55); }
   input:focus, select:focus, textarea:focus{
     border-bottom-color: var(--gold-light);
   }
@@ -499,7 +499,7 @@
   .event-type-toggle input:checked + label{
     border-color: var(--gold);
     color: var(--gold-light);
-    background: rgba(201,162,39,0.1);
+    background: rgba(201,169,110,0.1);
   }
 
   .form-submit{
@@ -529,7 +529,7 @@
     margin-top: 16px;
     padding: 12px 14px;
     border: 1px solid var(--emerald-light);
-    background: rgba(47,74,60,0.35);
+    background: rgba(43,64,95,0.35);
     font-size: 0.85rem;
     border-radius: var(--radius);
   }
@@ -554,7 +554,7 @@
     color: var(--cream-dim);
   }
   .footer-links a:hover{ color: var(--gold-light); }
-  footer .fine{ color: rgba(244,234,216,0.4); font-size: 0.78rem; }
+  footer .fine{ color: rgba(243,238,228,0.62); font-size: 0.8rem; }
 
   /* ---------- Reveal on scroll ---------- */
   .reveal{
@@ -594,7 +594,7 @@
   @media (max-width:640px){
     .nav-inner{padding:14px 20px;}
     .menu-toggle{display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);color:var(--cream);width:42px;height:38px;font-size:1.15rem;cursor:pointer;margin-left:auto;margin-right:10px;}
-    .mobile-menu{position:fixed;top:67px;left:0;right:0;z-index:39;background:rgba(36,16,20,.98);border-bottom:1px solid var(--line);padding:12px 20px;flex-direction:column;}
+    .mobile-menu{position:fixed;top:67px;left:0;right:0;z-index:39;background:rgba(15,26,43,.98);border-bottom:1px solid var(--line);padding:12px 20px;flex-direction:column;}
     .mobile-menu[hidden]{display:none;}
     .mobile-menu:not([hidden]){display:flex;}
     .mobile-menu a{padding:13px 0;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:var(--cream-dim);border-bottom:1px solid var(--line);}
